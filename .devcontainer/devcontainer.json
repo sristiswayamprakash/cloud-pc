@@ -1,0 +1,12 @@
+{
+  "name": "Cloud PC"
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+   "features": {
+     "ghcr.io/devcontainers/feautres/desktop-lite:1"
+   }, 
+  "forwardports": [6080]
+   "hostrequirements": {"cpu":12}
+  .
+
+🔑 Desktop password: Swayam
+🌐 Open port 6080 in the Ports tab (globe icon) → Connect
